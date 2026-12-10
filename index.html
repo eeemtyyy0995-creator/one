@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>يوم واحد بدون إجازة</title>
+<meta name="claude:search" content="لعبة قصيرة بالعربية تضع اللاعب مكان شخص مصاب بالسكري من النوع الأول ليوم كامل. يمر بستة مواقف مع سؤال عن السبب في كل موقف، مثل ارتفاع الفجر والرياضة والتوتر والهبوط ويشاهد خط السكر يتذبذب، وفي النهاية يرى أن رقم التراكمي قد يبدو جيدا ويخفي القمم والقيعان. تشبه محاكاة جهاز قياس السكر المستمر.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f8f7;--fg:#16343b;--mut:#536d72;--card:#fff;--line:#cbdcda;--ac:#087e8b;--acfg:#fff;--ok:#16794b;--hi:#b84a12;--lo:#b4233a;--band:rgba(22,121,75,.13);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101d22;--fg:#e5f2ef;--mut:#a5bab7;--card:#192a30;--line:#32474c;--ac:#51c7c5;--acfg:#102629;--ok:#67d69a;--hi:#ffad70;--lo:#ff8290;--band:rgba(103,214,154,.16);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101d22;--fg:#e5f2ef;--mut:#a5bab7;--card:#192a30;--line:#32474c;--ac:#51c7c5;--acfg:#102629;--ok:#67d69a;--hi:#ffad70;--lo:#ff8290;--band:rgba(103,214,154,.16);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Tajawal,"Segoe UI",Tahoma,sans-serif;line-height:1.7;font-size:17px}
+main{max-width:480px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:12px}
+h1{font-size:30px;font-weight:800;margin:0 0 8px;line-height:1.3}
+p{margin:0 0 10px}
+small{color:var(--mut);font-size:14px}
+.hd{display:flex;justify-content:space-between;align-items:flex-end}
+.cgm{font-size:40px;font-weight:800;line-height:1.1;direction:ltr;text-align:right}
+.tm{font-weight:800;color:var(--ac);margin-bottom:4px}
+button{display:block;width:100%;min-height:50px;margin-top:10px;padding:10px 14px;font:inherit;font-weight:500;text-align:start;color:var(--fg);background:transparent;border:1.5px solid var(--line);border-radius:12px;cursor:pointer}
+button:hover{border-color:var(--ac)}
+button:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+button.go{background:var(--ac);color:var(--acfg);border-color:var(--ac);text-align:center;font-weight:800}
+svg{width:100%;height:auto;display:block;margin-top:8px}
+.ax{font-size:9px;fill:var(--mut)}
+.big{font-size:44px;font-weight:800;line-height:1.2}
+.fact{border-inline-start:3px solid var(--ac);padding-inline-start:10px;margin-top:6px}
+a{color:var(--ac);font-weight:500}
+.st{display:flex;gap:8px;margin-top:8px}
+.st div{flex:1;border:1px solid var(--line);border-radius:10px;padding:6px;text-align:center;font-size:13px;color:var(--mut)}
+.st b{display:block;font-size:22px;color:var(--fg)}
+.why{margin:6px 0 10px;padding-inline-start:20px}.why li{margin-bottom:8px}.hid{display:inline-block;font-size:12px;font-weight:500;color:var(--acfg);background:var(--ac);border-radius:8px;padding:0 8px;margin-inline-start:4px}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+var S=[
+{t:"7:00 ص",h:"صحيت",x:"صحيت من النوم والجهاز يقول 195. ما أكلت شي، وما سويت شي غلط بالليل.",
+c:[{l:"أصحح بجرعة قبل الفطور",p:[[8,165]],o:"صححت ونزل لـ 165."},{l:"أفطر عادي وأتجاهل",p:[[8,205]],o:"كملت، وبقي فوق 200."}],
+q:"إيش تتوقع سبب الارتفاع؟",
+a:[["العشاء كان متأخر؟","خطر على بالك أكيد. بس عشاءك كان خفيف وقبل ست ساعات."],["الجرعة كانت ناقصة؟","أغلب الناس يلومون الجرعة، وهنا غالبا مو هي."],["سبب ما أدري إيش","وهذا أصدق جواب. أحيانا السبب فعلا ما يتحدد."],["هرمونات الفجر","صح، وهذا اللي ما ينتبه له أغلب الناس."]],
+w:[["هرمونات آخر الليل (الكورتيزول وهرمون النمو) ترفع السكر قبل ما تصحى.",1],["نوم قليل أو متقطع يخلي الجسم أقل استجابة للإنسولين.",1],["مفعول إنسولين أمس ينتهي قبل الصبح.",0],["وأحيانا ما فيه سبب نقدر نحدده.",0]]},
+{t:"8:00 ص",h:"الفطور",x:"فطورك نفس فطور أمس بالضبط، ونفس الجرعة اللي مشّت أمس تمام.",
+c:[{l:"نفس الجرعة المعتادة",p:[[9.5,255],[11,150]],o:"نفس الأكل ونفس الجرعة، بس اليوم طلع 255."},{l:"أزوّد الجرعة احتياط",p:[[9,180],[10.5,70],[11,68]],o:"زوّدت عشان ما يرتفع، فنزل لـ 68 قبل ما يخلص الصباح."},{l:"أقلل الجرعة خوف الهبوط",p:[[9.5,285],[11,215]],o:"خفت من الهبوط، فطلع فوق 280 وبقيت ثقيل ومتعب."}],
+q:"نفس الأكل ونفس الجرعة، ونتيجة مختلفة. ليش؟",
+a:[["أكلت أكثر من أمس","ما تغيّر شي، نفس الصحن."],["الجهاز غلطان","ممكن أحيانا، بس هنا القراءة صحيحة."],["ما أدري","وهذا اللي يصير فعلا كثير."],["النوم والتوتر والهرمونات","صح، وكلها ما تنشاف."]],
+w:[["نومك ومستوى توترك يغيّران حساسية جسمك للإنسولين.",1],["مكان الحقنة: بعض المواضع تمتص أسرع، ومكان تكرر الحقن فيه يمتص أبطأ.",1],["الحر أو الحمام الساخن يسرّعان امتصاص الإنسولين.",1]]},
+{t:"11:00 ص",h:"اجتماع مشدود",x:"اجتماع طويل ومتوتر، وتمشيت بين الاجتماعات. ما أكلت شي، ومع ذلك السكر يطلع.",
+c:[{l:"أتجاهل وأكمل",p:[[12,190],[13,175]],o:"ارتفع لـ 190 بدون أكل، وبقيت أفكر فيه طول الاجتماع."},{l:"أصحح بجرعة صغيرة",p:[[12,145],[13,95]],o:"نزل لـ 95. كويس، بس نص تركيزك كان على الرقم مو على الاجتماع."}],
+q:"ما أكلت شي وارتفع. ليش؟",
+a:[["نسيت جرعة؟","لا، ما في جرعة منسية."],["بقايا الفطور","الفطور خلص مفعوله من ساعات."],["التوتر لوحده","صح! وهذا اللي يستغربه كثير من الناس."],["ما أدري","وهذا طبيعي، لأن الأسباب تتداخل."]],
+w:[["التوتر يفرز أدرينالين وكورتيزول، فيطلق الكبد سكر في الدم.",1],["القهوة قد تؤثر في السكر لدى بعض الأشخاص، ويختلف ذلك من شخص لآخر.",1],["قلة الشرب تركّز السكر في الدم.",1]]},
+{t:"4:30 م",h:"هبوط مفاجئ",x:"جرعة الغداء كانت عادية. وأنت في موعد مهم: رجفة وعرق وتشوش. الجهاز ينذر، 58 ونازل.",
+c:[{l:"أوقف وآخذ سكر سريع",p:[[17,85],[19,175]],o:"عالجت الهبوط. ارتفع إلى 85، ثم صعد لاحقا في هذا السيناريو."},{l:"أكمل وأتحمل",p:[[17.3,48],[18,44],[19,130]],o:"استمر الهبوط إلى 44. الهبوط الشديد قد يمنع الشخص من علاج نفسه."}],
+q:"ليش نزل مع إن الغداء والجرعة عاديين؟",
+a:[["أخذت جرعة زيادة","لا، نفس جرعتك المعتادة."],["نسيت آكل","أكلت غداءك كامل."],["نشاطك قبلها","صح، وهذا من أكثر الأسباب اللي تنسى."],["ما أدري","وكثير مرات هذا اللي يصير."]],
+w:[["مشيك بين الاجتماعات يرفع حساسية الجسم للإنسولين لساعات طويلة.",1],["الحرارة تسرّع امتصاص الإنسولين.",1],["الإنسولين يبقى شغال بعد الجرعة، ومفعوله يتغير من يوم لثاني.",0]]},
+{t:"7:00 م",h:"رياضة",x:"قررت تتمرن بعد الدوام عشان صحتك، والسكر لسه متذبذب بعد الهبوط.",
+c:[{l:"مشي خفيف",p:[[19.6,120],[20,90]],o:"نزل لـ 90 بسرعة."},{l:"تمرين قوي (جري أو أوزان)",p:[[19.6,240],[20,225]],o:"عكس المتوقع: ارتفع لـ 240."},{l:"آكل سناك قبل التمرين",p:[[19.6,185],[20,150]],o:"ما نزل، بس صار عندك كارب إضافي لازم تحسبه."}],
+q:"الرياضة تسوي إيش بالسكر؟",
+a:[["تنزّله دايما","هذا اللي يتوقعه الكل، وما هو دايما صح."],["ترفعه دايما","مو دايما."],["الاثنين، حسب النوع والشدة","صح! وما تعرف النتيجة إلا بعد ما تجرب."],["ما تأثر","تأثر أكيد."]],
+w:[["تمرين خفيف وطويل ينزّل السكر لأن العضلات تستهلكه.",0],["تمرين قوي أو سريع يفرز أدرينالين فيرفعه مؤقتا.",1],["وممكن ينزل بعده بساعات، حتى وأنت نايم.",1]]},
+{t:"8:30 م",h:"عشاء بيتزا وليل طويل",x:"دهون وكارب، وتأثيرها يتأخر ساعات. وقبل النوم تصحح ارتفاع.",
+c:[{l:"جرعة كاملة الحين",p:[[21,90],[23,70],[25,240],[26,175],[27.3,62],[28.3,100],[31,125]],o:"نزل لـ 70، بعدها ارتفع لـ 240، وبعد التصحيح صحاك الجهاز الساعة 3 على 62."},{l:"أقسم الجرعة على مرتين",p:[[22,165],[25,150],[26,175],[27.5,55],[28.7,90],[31,125]],o:"أحسن، بس بعد تصحيح ما قبل النوم صحاك الجهاز الساعة 3 على 55."}],
+q:"ليش نزل الساعة 3 وإنت نايم؟",
+a:[["الجرعة الأخيرة زيادة","قريب، بس مو لوحدها."],["البيتزا","ما لها علاقة مباشرة بالهبوط."],["الجهاز غلطان","ممكن لو نمت على الحساس، بس هنا القراءة صحيحة."],["تراكم الإنسولين والتمرين","صح، وهذي أسباب ما تخطر على بال."]],
+w:[["الدهون قد تؤخر أو تطيل ارتفاع السكر بعد الوجبة؛ توقيت الاستجابة يختلف بين الأشخاص.",1],["قد يتداخل مفعول جرعات الإنسولين المتقاربة زمنيا.",1],["تمرين المساء يخلي الجسم أكثر حساسية للإنسولين طول الليل.",1]]}
+];
+var pts=[[7,195]],i=0,app=document.getElementById("app");
+function val(h){for(var k=1;k<pts.length;k++){if(h<=pts[k][0]){var a=pts[k-1],b=pts[k];return a[1]+(b[1]-a[1])*(h-a[0])/(b[0]-a[0]);}}return pts[pts.length-1][1];}
+function col(v){return v<70?"var(--lo)":v>180?"var(--hi)":"var(--ok)";}
+function chart(m){
+var W=340,H=170,L=28,R=6,T=8,B=20,e=pts[pts.length-1][0];
+function X(h){return L+(h-7)/24*(W-L-R);}
+function Y(v){v=Math.min(300,Math.max(40,v));return T+(300-v)/260*(H-T-B);}
+var s='<svg viewBox="0 0 '+W+' '+H+'" style="direction:ltr" role="img" aria-label="مخطط السكر خلال اليوم"><rect x="'+L+'" y="'+Y(180)+'" width="'+(W-L-R)+'" height="'+(Y(70)-Y(180))+'" fill="var(--band)"/>';
+[70,180].forEach(function(v){s+='<text x="2" y="'+(Y(v)+3)+'" class="ax">'+v+'</text>';});
+[[7,"7ص"],[13,"1م"],[19,"7م"],[25,"1ص"],[31,"7ص"]].forEach(function(a){s+='<text x="'+X(a[0])+'" y="'+(H-5)+'" class="ax" text-anchor="middle">'+a[1]+'</text>';});
+if(m){s+='<line x1="'+L+'" y1="'+Y(m)+'" x2="'+(W-R)+'" y2="'+Y(m)+'" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="4 4" opacity=".6"/>';}
+for(var h=7;h<e-0.001;h+=0.1){var h2=Math.min(h+0.1,e),a=val(h),b=val(h2);s+='<line x1="'+X(h)+'" y1="'+Y(a)+'" x2="'+X(h2)+'" y2="'+Y(b)+'" stroke="'+col((a+b)/2)+'" stroke-width="2.6" stroke-linecap="round"/>';}
+return s+'</svg>';}
+function head(){var e=pts[pts.length-1][0],c=Math.round(val(e)),d=c-val(Math.max(7,e-0.4)),ar=d>25?"↑":d>8?"↗":d<-25?"↓":d<-8?"↘":"→";
+return '<div class="hd"><div><small>قراءة الجهاز (mg/dL)</small><div class="cgm" style="color:'+col(c)+'">'+c+' '+ar+'</div></div><small>'+(i+1)+' من '+S.length+'</small></div>';}
+function intro(){app.innerHTML='<section class="card"><h1>يوم واحد بدون إجازة</h1><p>ثلاث دقايق تقريبا. عِش يومًا افتراضيًا مع شخص لديه سكري النوع الأول. في كل موقف اختر ما يحدث، ثم خمن السبب. هذه محاكاة تثقيفية؛ الأرقام والخيارات مختلقة للتوضيح وليست إرشادات لعلاجك أو لتعديل جرعاتك.</p><button class="go" onclick="show()">ابدأ اليوم</button></section>';}
+function show(){var s=S[i];if(i===3&&pts[pts.length-1][0]<16.5){pts=pts.concat([[16.5,58]]);}app.innerHTML=head()+chart()+'<section class="card"><div class="tm">'+s.t+' · '+s.h+'</div><p>'+s.x+'</p>'+s.c.map(function(c,k){return '<button onclick="pick('+k+')">'+c.l+'</button>';}).join("")+'</section>';}
+function pick(k){var s=S[i],c=s.c[k];pts=pts.concat(c.p);app.innerHTML=head()+chart()+'<section class="card"><p>'+c.o+'</p><div class="tm">'+s.q+'</div>'+s.a.map(function(a,j){return '<button onclick="ans('+j+')">'+a[0]+'</button>';}).join("")+'</section>';window.scrollTo(0,0);}
+function ans(j){var s=S[i];app.innerHTML=head()+chart()+'<section class="card"><p><b>'+s.a[j][1]+'</b></p><div class="tm">الأسباب الممكنة</div><ul class="why">'+s.w.map(function(w){return '<li>'+w[0]+(w[1]?' <span class="hid">ما يخطر على البال</span>':'')+'</li>';}).join("")+'</ul><button class="go" onclick="next()">'+(i<S.length-1?"كمّل اليوم":"شوف النتيجة")+'</button></section>';window.scrollTo(0,0);}
+function next(){i++;if(i<S.length){show();}else{fin();}window.scrollTo(0,0);}
+function fin(){var n=0,sum=0,inr=0,mn=999,mx=0;
+for(var h=7;h<31;h+=0.05){var v=val(h);n++;sum+=v;if(v>=70&&v<=180)inr++;mn=Math.min(mn,v);mx=Math.max(mx,v);}
+var m=sum/n,out=Math.round((1-inr/n)*24);
+app.innerHTML='<section class="card"><small>متوسط قراءات اليوم الافتراضي</small><div class="big">'+Math.round(m)+' mg/dL</div><p>متوسط يوم واحد لا يحسب نتيجة التراكمي؛ HbA1c يعكس متوسطا على مدى أشهر.</p></section>'+
+'<section class="card"><small>يومك الافتراضي؛ الخط المتقطع هو المتوسط، والمنطقة المظللة 70–180 mg/dL</small>'+chart(m)+
+'<div class="st"><div><b style="color:var(--lo)">'+Math.round(mn)+'</b>أدنى</div><div><b style="color:var(--hi)">'+Math.round(mx)+'</b>أعلى</div><div><b>'+out+'</b>ساعة خارج النطاق</div></div></section>'+
+'<section class="card"><p>التراكمي متوسط، والمتوسط يخفي القمم والقيعان. شخصين ممكن يطلع عندهم نفس الرقم بالضبط: واحد سكره هادي طول اليوم، وواحد عاش اللي شفته الحين.</p><p>لاحظت؟ في كل موقف السبب ما كان واحد، وأغلبها ما يخطر على البال. وهذا اللي نتعامل معه كل يوم.</p><p>أما بياناتي الشخصية فتُظهر HbA1c قدره 6.9% ووقتا في النطاق يتراوح بين 72% و76%. وهذا يعادل قرابة ست ساعات يوميا خارجه.</p><p>شكرا إنك جربت. لما نتكلم عن السكري، ننظر للصورة كاملة: الوقت في النطاق والهبوط، إلى جانب HbA1c.</p><small>للمعلومات العامة: <a href="https://diabetes.org/about-diabetes/devices-technology/cgm-time-in-range" target="_blank" rel="noopener">الجمعية الأمريكية للسكري عن الوقت في النطاق</a> · <a href="https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html" target="_blank" rel="noopener">مراكز مكافحة الأمراض عن هبوط السكر</a> · <a href="https://professional.diabetes.org/glucose_calc" target="_blank" rel="noopener">حاسبة HbA1c ومتوسط السكر</a></small><button onclick="restart()">العب مرة ثانية</button></section>';}
+function restart(){pts=[[7,195]];i=0;intro();window.scrollTo(0,0);}
+intro();
+</script>
+</body>
+</html>
